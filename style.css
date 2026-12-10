@@ -1,115 +1,41 @@
-:root {
-    --bg-color: #f8fafc;
-    --card-bg: #ffffff;
-    --text-color: #334155;
-    --heading-color: #0f172a;
-    --accent-color: #2563eb;
-    --border-color: #e2e8f0;
-}
-
-body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
-}
-
-.container {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-header {
-    background-color: var(--card-bg);
-    border-bottom: 1px solid var(--border-color);
-    padding: 40px 0 20px 0;
-    text-align: center;
-}
-
-header h1 {
-    margin: 0;
+.blog-post h3 {
+    margin: 0 0 6px 0;
     color: var(--heading-color);
-    font-size: 2rem;
+    font-size: 1.3rem;
 }
 
-header p {
-    margin: 5px 0 20px 0;
+.post-meta {
+    font-size: 0.85rem;
     color: #64748b;
+    margin: 0 0 16px 0;
 }
 
-nav a {
-    color: var(--accent-color);
-    text-decoration: none;
-    margin: 0 12px;
-    font-weight: 500;
+.blog-post p {
+    margin-bottom: 14px;
 }
 
-nav a:hover {
-    text-decoration: underline;
-}
-
-.card {
-    background: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    padding: 24px;
-    margin: 24px 0;
-}
-
-h2 {
-    color: var(--heading-color);
-    border-bottom: 2px solid var(--border-color);
-    padding-bottom: 8px;
-    margin-top: 0;
-}
-
-.project-item {
-    margin-bottom: 20px;
-}
-
-.project-item:last-child {
-    margin-bottom: 0;
-}
-
-.project-item h3 {
-    margin: 0 0 5px 0;
-    color: var(--heading-color);
-}
-
-.skills-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.skills-grid span {
-    background: #eff6ff;
-    color: var(--accent-color);
-    border: 1px solid #bfdbfe;
-    padding: 6px 14px;
-    border-radius: 20px;
+.post-footer {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-color);
     font-size: 0.9rem;
-    font-weight: 500;
 }
 
-.contact-links a {
-    display: inline-block;
-    margin-right: 15px;
+.post-footer p {
+    margin: 6px 0;
+}
+
+.post-footer a {
     color: var(--accent-color);
     text-decoration: none;
     font-weight: 500;
 }
 
-.contact-links a:hover {
+.post-footer a:hover {
     text-decoration: underline;
 }
 
-footer {
-    text-align: center;
-    padding: 20px 0;
-    color: #94a3b8;
+.ai-note {
+    color: #64748b;
     font-size: 0.85rem;
 }
